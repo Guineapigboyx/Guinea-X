@@ -571,12 +571,12 @@ Material material_from(
                         } else { // 37
 #ifdef HARDCODED_EMISSION
                             // Weak golden light
-                            float blue = isolate_hue(hsl, 200.0, 30.0);
+                            float gold = isolate_hue(hsl, 45.0, 20.0);
                             material.emission = 0.8 * albedo_sqrt *
                                 linear_step(0.47,
                                             0.50,
                                             0.2 * hsl.y + 0.5 * hsl.z +
-                                                0.1 * blue);
+                                                0.3 * gold);
 #endif
                         }
                     } else { // 38-40
