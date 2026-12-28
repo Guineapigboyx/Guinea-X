@@ -351,7 +351,7 @@ void main() {
         albedo = overlay_id == 0u ? albedo + overlays.rgb
                                   : albedo; // enchantment glint
         albedo = overlay_id == 1u && !is_hand
-            ? 2.0 * albedo * overlays.rgb
+            ? mix(albedo, vec3(1.0), overlays.r)
             : albedo; // damage overlay
 #endif
 
