@@ -18,7 +18,7 @@ vec3 get_emitted_light(uint block_id) {
 
 vec3 get_tint(uint block_id, bool is_transparent) {
     if (is_translucent(block_id)) {
-        return texelFetch(light_data_sampler, ivec2(int(block_id) - 99, 1), 0)
+        return texelFetch(light_data_sampler, ivec2(int(block_id) - 83, 1), 0)
             .rgb;
     } else {
         return vec3(is_transparent);
