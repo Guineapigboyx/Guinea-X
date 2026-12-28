@@ -28,7 +28,7 @@ float clouds_l0_cumulus_stratus_blend(Weather weather) {
 }
 
 vec2 clouds_l0_coverage(Weather weather, float cumulus_congestus_blend) {
-    // very high temperature -> lower coverage
+    // very high temperature -> lower coveragez
     // higher humidity -> higher coverage
     float temperature_weight =
         1.0 - 0.15 * linear_step(0.6, 1.0, weather.temperature);

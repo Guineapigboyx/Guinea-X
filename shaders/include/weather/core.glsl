@@ -70,7 +70,7 @@ float weather_humidity() {
 
     // Weather-based variation
 
-    humidity += wetness;
+    humidity += (wetness / 8);
 
     // User adjustment
 
@@ -96,7 +96,7 @@ float weather_wind() {
 
     // Weather-based variation
 
-    wind += 0.33 * wetness;
+    wind += 0.33 * (wetness / 8);
 
     // User adjustment
 
