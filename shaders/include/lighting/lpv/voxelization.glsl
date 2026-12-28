@@ -60,9 +60,9 @@ bool is_voxelized(uint block_id, bool vertex_at_grid_corner) {
         block_id == 18u || // Transparent metal objects
         block_id == 28u || // Transparent copper objects
         block_id == 30u || // Transparent wood objects
-        block_id == 80u; // Miscellaneous transparent
+        block_id == 99u; // Miscellaneous transparent
 
-    bool is_light_emitting_block = 32u <= block_id && block_id < 64u;
+    bool is_light_emitting_block = 32u <= block_id && block_id < 83u;
 
     return (vertex_at_grid_corner || is_light_emitting_block) && is_terrain &&
         !is_transparent_block;
@@ -111,7 +111,7 @@ void update_voxel_map(uint block_id) {
         block_id == 14u || // Strong SSS
         block_id == 15u // Weak SSS
     ) {
-        block_id = 79; // light gray tint
+        block_id = 89; // light gray tint
     }
 
     // Mark transparent light sources

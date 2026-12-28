@@ -812,8 +812,103 @@ Material material_from(
             }
         }
     }
+                        if (material_mask < 82u) { // 32-34
+                        if (material_mask == 64u) {
+                            #ifdef HARDCODED_EMISSION
+                        // green glow
+                        float green = isolate_hue(hsl, 120.0, 35.0);
+                            material.emission =
+                                vec3(0.4, 1.0, 0.4) *
+                                albedo_sqrt *
+                                linear_step(
+                                    0.45,
+                                    0.55,
+                                    0.2 * hsl.y +
+                                    0.5 * hsl.z +
+                                    0.45 * green
+                                );
+#endif
+                        } else if (material_mask == 65u) {
+                            #ifdef HARDCODED_EMISSION
+                        // brown glow
+                        float brown = isolate_hue(hsl, 30.0, 25.0);
 
-    if (64u <= material_mask && material_mask < 80u) {
+                        material.emission =
+                            vec3(0.75, 0.52, 0.62) *
+                            albedo_sqrt *
+                            linear_step(
+                                0.45,
+                                0.55,
+                                0.2 * hsl.y +
+                                0.5 * hsl.z +
+                                0.3 * brown
+                            );
+#endif
+                        } else if (material_mask == 66u) {
+                          #ifdef HARDCODED_EMISSION
+                        // blue glow
+                        float blue = isolate_hue(hsl, 210.0, 25.0);
+
+                        material.emission =
+                            vec3(0.2, 0.45, 1.0) *
+                            albedo_sqrt *
+                            linear_step(
+                                0.45,
+                                0.55,
+                                0.1 * hsl.y +
+                                0.7 * hsl.z +
+                                0.3 * blue
+                            );
+#endif
+                        } else if (material_mask == 67u) {
+                            #ifdef HARDCODED_EMISSION
+                        // red glow
+                        float red = isolate_hue(hsl, 0.0, 25.0);
+
+                        material.emission =
+                            vec3(1.0, 0.25, 0.2) *
+                            albedo_sqrt *
+                            linear_step(
+                                0.45,
+                                0.55,
+                                0.2 * hsl.y +
+                                0.5 * hsl.z +
+                                0.3 * red
+                            );
+#endif
+                        } else if (material_mask == 68u) {
+                            #ifdef HARDCODED_EMISSION
+                            // purple glow
+                            float purple = isolate_hue(hsl, 270.0, 25.0);
+
+                            material.emission =
+                                vec3(0.75, 0.2, 1.0) *
+                                albedo_sqrt *
+                                linear_step(
+                                    0.45,
+                                    0.55,
+                                    0.2 * hsl.y +
+                                    0.5 * hsl.z +
+                                    0.7 * purple
+                                );
+#endif
+                       } else if (material_mask > 68u) {
+                            #ifdef HARDCODED_EMISSION
+                            // Colored light with no emissive texture
+                            material.emission =
+                                vec3(0.75, 0.2, 1.0) *
+                                albedo_sqrt *
+                                linear_step(
+                                    0.0,
+                                    0.0,
+                                    0.0 * hsl.y +
+                                    0.0 * hsl.z +
+                                    0.0 * 1
+                                );
+#endif
+}}
+
+    if (83u <= material_mask && material_mask < 99u) {
 // Stained glass, honey and slime
 #ifdef HARDCODED_SPECULAR
         material.f0 = vec3(0.04);

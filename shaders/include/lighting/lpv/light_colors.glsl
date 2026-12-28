@@ -1,7 +1,7 @@
 #if !defined INCLUDE_LIGHTING_LPV_LIGHT_COLORS
 #define INCLUDE_LIGHTING_LPV_LIGHT_COLORS
 
-const vec3[32] light_color = vec3[32](
+const vec3[51] light_color = vec3[51](
     vec3(1.00, 1.00, 1.00) * 12.0, // Strong white light
     vec3(1.00, 1.00, 1.00) * 4.0, // Medium white light
     vec3(1.00, 1.00, 1.00) * 1.0, // Weak white light
@@ -33,7 +33,27 @@ const vec3[32] light_color = vec3[32](
     vec3(0.85, 1.3, 1.0) * 3.9, // Copper torch and lanterns
     vec3(1.00, 0.57, 0.30) * 8.0, // Copper Bulbs
     vec3(0.60, 0.10, 1.00) * 12.0, // Nether portal
-    vec3(0.0) // End portal
+    vec3(0.0), // End portal
+    //guinea colors
+    vec3(0.86, 1.00, 0.44) * 2.5, // green glow
+    vec3(0.55, 0.32, 0.12) * 2.5, // Brown glow
+    vec3(0.2, 0.45, 1.0) * 2.5, // Blue glow
+    vec3(1.0, 0.25, 0.2) * 5.0, // Red glow
+    vec3(0.75, 0.2, 1.0) * 2.5, // Purple glow
+    vec3(1.00, 1.00, 1.00) * 1, // white
+    vec3(0.55, 0.32, 0.12) * 14.0, // brown
+    vec3(1.0, 0.25, 0.2) * 14.0, // red
+    vec3(1.00, 0.45, 0.10) * 14.0, // orange
+    vec3(1.00, 0.57, 0.30) * 14.0, // yellow
+    vec3(0.65, 1.0, 0.12) * 14.0, // lime
+    vec3(0.86, 1.00, 0.44) * 14.0, // green
+    vec3(0.15, 0.95, 1.0) * 14.0, // cyan
+    vec3(0.35, 0.65, 1.0) * 14.0, // light blue
+    vec3(0.2, 0.45, 1.0) * 14.0, // blue
+    vec3(0.75, 0.2, 1.0) * 14.0, // purple
+    vec3(1.0, 0.15, 0.95) * 14.0, // Megenta
+    vec3(0.60, 0.10, 1.00) * 14.0, // pink
+    vec3(0.0, 0.0, 0.0) * 1.0 // unused
 );
 
 const vec3[16] tint_color = vec3[16](
