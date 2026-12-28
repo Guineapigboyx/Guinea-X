@@ -111,7 +111,7 @@ void update_voxel_map(uint block_id) {
         block_id == 14u || // Strong SSS
         block_id == 15u // Weak SSS
     ) {
-        block_id = 89; // light gray tint
+        block_id = 98; // light gray tint
     }
 
     // Mark transparent light sources

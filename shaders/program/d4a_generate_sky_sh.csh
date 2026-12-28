@@ -124,7 +124,7 @@ for (uint stride = sample_count / 2u; stride > 0u; stride /= 2u) {
     barrier();
 
     PARALLEL_REDUCTION_ITER(128u)
-    PARALLEL_REDUCTION_ITER(83u)
+    PARALLEL_REDUCTION_ITER(64u)
     PARALLEL_REDUCTION_ITER(32u)
     PARALLEL_REDUCTION_ITER(16u)
     PARALLEL_REDUCTION_ITER(8u)
