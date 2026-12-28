@@ -31,7 +31,7 @@ vec3 aurora_color(vec3 pos, float altitude_fraction) {
 }
 
 vec3 draw_aurora(vec3 ray_dir, float dither) {
-    const uint step_count = 83u;
+    const uint step_count = 64u;
     const float rcp_steps = rcp(float(step_count));
     const float volume_bottom = 1000.0;
     const float volume_top = 3000.0;
